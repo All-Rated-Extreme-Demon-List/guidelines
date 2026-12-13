@@ -9,3 +9,7 @@ If you use a webcam, please make sure it does not cover or obscure parts of your
 ### Invisible Level Requirements
 
 For levels that have primarily invisible gameplay such as of Ambrosia or M A N I X, players are required to submit [raw footage](#raw-footage) in the form of a [liveplay](#liveplays) of their monitor.
+
+
+### Placeholding
+"Placeholding" is the process of a player creating a submission for a level they plan to beat but haven't yet, then updating that submission with their completion video after they record their completion. Placeholding a record will result in the record being denied and the submitter being banned!
