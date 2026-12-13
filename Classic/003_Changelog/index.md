@@ -2,6 +2,8 @@
 
 This section will list a changelog for these guidelines, along with the dates of each change:
 
+> December 12th, 2026 - Moved player bans to a new section with more details, added temporary ban support
+
 > * September 23rd, 2026 - Clarified invisible level submission requirements, added more detailed platformer guidelines
 
 > * June 22nd, 2026 - Required all custom copies to be approved by list staff before submission, disallowed completions on local copies, removed option to screenshare raw footage through Discord, FPS requirement for raw footage.
