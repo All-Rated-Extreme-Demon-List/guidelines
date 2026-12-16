@@ -2,6 +2,8 @@
 
 This section will list a changelog for these guidelines, along with the dates of each change:
 
+> - December 15th, 2026 - Completion video FPS requirement
+
 > - December 12th, 2026 - Moved player bans to a new section with more details, added temporary ban support, banned placeholding
 
 > - September 23rd, 2026 - Clarified invisible level submission requirements, added more detailed platformer guidelines
